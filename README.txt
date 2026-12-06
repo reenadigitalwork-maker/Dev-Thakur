@@ -20,3 +20,5 @@ IMPORTANT:
 - This is a static HTML/CSS/JS website. No paid service or build command is needed.
 - The homepage links to the SEO guide. The SEO guide links back to the homepage.
 - The content is educational. It does not promise Google rankings or SEO results.
+
+DESIGN UPDATE: This version uses stronger dark-blue contrast, larger readable text, tighter section spacing, improved header/footer styling, hover effects and gentle scroll-reveal animations.
